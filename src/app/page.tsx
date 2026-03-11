@@ -112,14 +112,14 @@ export default function Home() {
 
       <div className="flex-grow grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="flex flex-col gap-2">
-          <div className="flex justify-between items-center">
+          <div className="flex justify-between items-center h-8">
             <Label htmlFor="input-json" inert={true}>
               Input JSON
             </Label>
             <Button
               onClick={handleClear}
               size="sm"
-              className="bg-zinc-500 hover:bg-zinc-600 text-white font-medium"
+              className="bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 font-medium transition-colors duration-150"
             >
               <Trash2 className="w-3.5 h-3.5 mr-1.5" />
               Clear
