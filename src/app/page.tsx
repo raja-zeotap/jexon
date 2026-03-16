@@ -1,11 +1,12 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
-import { FileJson, FileOutput, Minimize2, Copy, Trash2 } from "lucide-react";
+import { FileJson, FileOutput, Minimize2, Copy, Trash2, Database } from "lucide-react";
 import {
   Select,
   SelectContent,
@@ -97,9 +98,18 @@ export default function Home() {
     <div className="flex flex-col min-h-screen bg-zinc-900 text-white font-mono p-4">
       <header className="flex justify-between items-center py-4">
         <h1 className="text-2xl font-bold" inert={true}>
-          JSON Formatter
+          <Link href="/" className="hover:text-cyan-400 transition-colors">
+            JSON Formatter
+          </Link>
         </h1>
         <div className="flex items-center gap-4">
+          <Link
+            href="/sql"
+            className="flex items-center gap-2 px-4 py-2 bg-zinc-800 hover:bg-zinc-700 text-cyan-400 border border-zinc-700 rounded-md transition-colors font-medium"
+          >
+            <Database className="w-4 h-4" />
+            SQL Formatter
+          </Link>
           <Button
             onClick={handleSampleJson}
             className="bg-zinc-800 hover:bg-zinc-700 text-cyan-400 border border-zinc-700 font-medium"
